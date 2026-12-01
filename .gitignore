@@ -1,0 +1,27 @@
+# Documente de referință (curs, pptx, zip): rămân doar local
+_referinte/
+*.pptx
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrete (proiectul nu folosește, dar e o plasă de siguranță)
+.env
+*.key
+
+# Baze de test locale (cea reală, data/carwatch.db, SE urcă în repo)
+*.db-journal
+*.db-wal
+*.db-shm

@@ -1,0 +1,48 @@
+# Car Market Watch: configurație
+# --------------------------------------------------------------------
+# Fișierul ăsta e singurul loc unde schimbi CE urmărește botul.
+# Codul nu trebuie atins ca să adaugi un model nou.
+
+[bot]
+# Ne identificăm sincer (regula 3 din curs). Pune link-ul repo-ului tău
+# după ce îl creezi pe GitHub, ca un admin Autovit să știe cine suntem.
+user_agent = "CarMarketWatch/1.0 (student project; +https://github.com/patrick-burasan24/car-market-watch)"
+# Minimum o secundă între cereri (regula 4). Adăugăm și un jitter aleator.
+min_delay_seconds = 2.0
+jitter_seconds = 1.0
+# Câte reîncercări pentru 429/503 (doar acestea se reîncearcă).
+max_retries = 3
+# Ultima zi în care botul mai scrapează (inclusiv), UTC.
+run_until = "2026-12-11"
+
+[alerts]
+# O scădere de preț devine alertă dacă trece măcar UNUL dintre praguri.
+min_drop_pct = 3.0        # procente
+min_drop_abs = 300        # în moneda anunțului (de obicei EUR)
+# „Ofertă bună”: anunț NOU cu preț cu cel puțin X% sub mediana
+# anunțurilor comparabile (aceeași căutare, an ±1, aceeași monedă).
+deal_pct = 15.0
+deal_min_samples = 5      # sub atâtea anunțuri comparabile, mediana nu e de încredere
+
+# Fiecare [[search]] = o pagină de listare Autovit.
+# ATENȚIE: robots.txt de pe Autovit interzice URL-uri care conțin "_price"
+# sau "[order]=", deci NU pune filtre de preț/sortare în URL.
+# Filtrul de preț îl facem noi, local, cu max_price.
+
+[[search]]
+name = "Dacia Logan"
+url = "https://www.autovit.ro/autoturisme/dacia/logan"
+max_pages = 2
+max_price = 6000          # alertă când un Logan apare/scade la ≤ 6000 EUR
+
+[[search]]
+name = "VW Golf"
+url = "https://www.autovit.ro/autoturisme/volkswagen/golf"
+max_pages = 2
+max_price = 8000
+
+[[search]]
+name = "Skoda Octavia"
+url = "https://www.autovit.ro/autoturisme/skoda/octavia"
+max_pages = 2
+max_price = 9000

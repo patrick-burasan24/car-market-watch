@@ -1,0 +1,62 @@
+# GitHub Actions = calculatorul din cloud care rulează botul pentru noi.
+# Nu stă pornit nonstop: GitHub pornește o mașină Linux nouă la fiecare
+# programare, rulează pașii de mai jos (~1–2 minute), apoi o distruge.
+# Starea (baza SQLite + raportul) se păstrează prin commit în repo.
+
+name: Car Market Watch
+
+on:
+  schedule:
+    # La minutul 17, la fiecare 6 ore (00:17, 06:17, 12:17, 18:17 UTC).
+    # Minutul 17 și nu 0: la ora fixă GitHub e aglomerat și întârzie job-urile.
+    - cron: "17 */6 * * *"
+  workflow_dispatch: {}   # buton „Run workflow” pentru rulări manuale
+
+# Principiul privilegiului minim: job-ul poate doar scrie conținut în repo.
+permissions:
+  contents: write
+
+# Două rulări simultane ar încerca să facă push la aceeași bază -> conflict.
+concurrency:
+  group: car-market-watch
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descarcă repo-ul
+        uses: actions/checkout@v4
+
+      - name: Instalează Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalează dependențele
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+
+      - name: Rulează scraper-ul
+        id: run
+        run: python -m carwatch run
+
+      # Rulează chiar dacă scraper-ul a eșuat sau a fost blocat:
+      # vrem ca raportul să arate și eșecurile.
+      - name: Salvează datele în repo
+        if: always()
+        run: |
+          git config user.name  "car-market-watch[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/carwatch.db reports/ALERTS.md
+          if git diff --cached --quiet; then
+            echo "Nimic nou de salvat."
+          else
+            git commit -m "data: rulare $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

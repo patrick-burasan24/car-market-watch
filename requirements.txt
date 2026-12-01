@@ -1,0 +1,6 @@
+# Versiuni fixate exact: o actualizare surpriză a unei biblioteci nu poate
+# strica botul în timp ce rulează nesupravegheat în cloud.
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.3.0
+pytest==8.3.4
