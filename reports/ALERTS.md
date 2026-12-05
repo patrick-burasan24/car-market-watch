@@ -1,6 +1,6 @@
 # 🚗 Car Market Watch: raport de prețuri
 
-_Generat automat: 2026-12-05 07:59 UTC. Botul rulează la ~6 ore până pe 2026-12-11._
+_Generat automat: 2026-12-05 20:40 UTC. Botul rulează la ~6 ore până pe 2026-12-11._
 
 > Rândurile marcate cu 🧪 sunt **date simulate** (20 nov–1 dec), generate ca demo. Restul sunt observații reale de pe Autovit.ro.
 
@@ -8,6 +8,7 @@ _Generat automat: 2026-12-05 07:59 UTC. Botul rulează la ~6 ore până pe 2026-
 
 | Pornită (UTC) | Stare | Pagini | Anunțuri | Notă |
 |---|---|---:|---:|---|
+| 2026-12-05 20:40 | ✅ ok | 6 | 192 |  |
 | 2026-12-05 07:59 | ✅ ok | 6 | 192 |  |
 | 2026-12-04 20:58 | ✅ ok | 6 | 192 |  |
 | 2026-12-04 09:45 | ✅ ok | 6 | 192 |  |
@@ -15,20 +16,30 @@ _Generat automat: 2026-12-05 07:59 UTC. Botul rulează la ~6 ore până pe 2026-
 | 2026-12-02 10:59 | ✅ ok | 6 | 192 |  |
 | 2026-12-01 10:22 | ✅ ok | 6 | 192 |  |
 | 🧪 2026-12-01 06:17 | ✅ ok | 6 | 68 | date simulate |
-| 🧪 2026-12-01 00:17 | ✅ ok | 6 | 66 | date simulate |
 
 ## Piața pe scurt (ultima observație a fiecărui anunț, EUR)
 
 | Căutare | Anunțuri urmărite | Min | Mediană | Max |
 |---|---:|---:|---:|---:|
-| Dacia Logan | 135 | 2.299 | 8.531 | 19.741 |
-| Skoda Octavia | 182 | 2.499 | 15.338 | 42.223 |
-| VW Golf | 152 | 3.499 | 13.820 | 37.900 |
+| Dacia Logan | 138 | 2.299 | 8.495 | 19.741 |
+| Skoda Octavia | 203 | 2.499 | 15.450 | 42.223 |
+| VW Golf | 161 | 1.800 | 13.950 | 37.900 |
 
-## Alerte (ultimele 60 din 283)
+## Alerte (ultimele 60 din 294)
 
 | Când (UTC) | Tip | Căutare | Detalii | Link |
 |---|---|---|---|---|
+| 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI Ambition (2022, 167.760 km): 13.390 EUR, cu 16% sub mediana de 15.983 EUR (108 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-ID7HQmJA.html) |
+| 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 1.6 TDI Active (2020, 179.000 km): 10.990 EUR, cu 23% sub mediana de 14.249 EUR (35 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-1-6-tdi-active-ID7HGWc0.html) |
+| 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia (2021, 190.190 km): 10.498 EUR, cu 34% sub mediana de 15.790 EUR (85 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ID7HQS5a.html) |
+| 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI Style (2021, 213.000 km): 11.990 EUR, cu 24% sub mediana de 15.795 EUR (84 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-style-ID7HQFDy.html) |
+| 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI DSG Style (2019, 257.000 km): 9.999 EUR, cu 20% sub mediana de 12.450 EUR (16 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-dsg-style-ID7HR66M.html) |
+| 2026-12-05 20:40 | 💎 Ofertă bună | VW Golf | Volkswagen Golf 1.5 eTSI DSG MHEV Life (2025, 11.723 km): 23.501 EUR, cu 17% sub mediana de 28.390 EUR (13 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-5-etsi-dsg-mhev-life-ID7HJFUK.html) |
+| 2026-12-05 20:40 | 💎 Ofertă bună | VW Golf | Volkswagen Golf 1.5 TSI OPF Life (2025, 34.000 km): 20.990 EUR, cu 27% sub mediana de 28.605 EUR (12 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-5-tsi-opf-life-ID7HNoXR.html) |
+| 2026-12-05 20:40 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.9 TDI Comfortline (2005, 314.000 km): 1.800 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-9-tdi-comfortline-ID7HR7Jf.html) |
+| 2026-12-05 20:40 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 2.0 TDI SCR DSG Comfortline (2013, 231.883 km): 6.990 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-2-0-tdi-scr-dsg-comfortline-ID7HQXln.html) |
+| 2026-12-05 20:40 | 🎯 Sub țintă | Dacia Logan | Dacia Logan 1.2 75CP Ambiance (2015, 185.000 km): 4.990 EUR ≤ ținta ta de 6.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/dacia-logan-ver-1-2-75cp-ambiance-ID7HQMFN.html) |
+| 2026-12-05 20:40 | 🎯 Sub țintă | Dacia Logan | Dacia Logan (2016, 149.000 km): 4.490 EUR ≤ ținta ta de 6.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/dacia-logan-ID7HKjrN.html) |
 | 2026-12-05 07:59 | 📉 Scădere preț | Skoda Octavia | Skoda Octavia 1.6 TDI (Green tec) Active (2016, 199.000 km): 5.850 -\> 5.650 EUR (-3.4%) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-1-6-tdi-green-tec-active-ID7HR4ul.html) |
 | 2026-12-05 07:59 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI DSG Style (2022, 175.967 km): 13.500 EUR, cu 16% sub mediana de 15.990 EUR (95 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-dsg-style-ID7HR3SG.html) |
 | 2026-12-05 07:59 | 🎯 Sub țintă | Skoda Octavia | Skoda Octavia 1.6 TDI AMBITION (2012, 247.523 km): 5.400 EUR ≤ ținta ta de 9.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-1-6-tdi-ambition-ID7HQzgu.html) |
@@ -78,14 +89,3 @@ _Generat automat: 2026-12-05 07:59 UTC. Botul rulează la ~6 ore până pe 2026-
 | 2026-12-03 15:08 | 📉 Scădere preț | Skoda Octavia | Skoda Octavia 2.0 TDI Ambition (2023, 149.092 km): 13.790 -\> 13.490 EUR (-2.2%) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-ID7HQEN5.html) |
 | 2026-12-03 15:08 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI (Green tec) DSG Ambition (2023, 227.645 km): 13.794 EUR, cu 19% sub mediana de 16.945 EUR (64 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-green-tec-dsg-ambition-ID7HQYu8.html) |
 | 2026-12-03 15:08 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI AMBITION DSG (2021, 222.143 km): 12.400 EUR, cu 22% sub mediana de 15.900 EUR (49 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-dsg-ID7HR84S.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.6 TDI DPF BlueMotion Technology DSG Style (2012, 268.500 km): 5.499 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-dpf-bluemotion-technology-dsg-style-ID7HQYhw.html) |
-| 2026-12-03 15:08 | 💎 Ofertă bună | VW Golf | Volkswagen Golf (2022, 130.458 km): 13.700 EUR, cu 19% sub mediana de 16.965 EUR (48 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ID7HR8zc.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf (2010, 233.551 km): 5.699 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ID7HQOcG.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.4 TSI Edition (2009, 189.000 km): 4.999 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-4-tsi-edition-ID7HR8D8.html) |
-| 2026-12-03 15:08 | 💎 Ofertă bună | VW Golf | Volkswagen Golf 1.6 TDI Comfortline (2020, 101.548 km): 11.900 EUR, cu 18% sub mediana de 14.450 EUR (26 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-comfortline-ID7HR7bL.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.2 TSI Style (2011, 198.000 km): 5.399 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-2-tsi-style-ID7HR74G.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.6 TDI DPF BMT DSG Comfortline (2013, 249.000 km): 6.499 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-dpf-bmt-dsg-comfortline-ID7HQMIJ.html) |
-| 2026-12-03 15:08 | 💎 Ofertă bună | VW Golf | Volkswagen Golf 1.6 TDI DSG Highline (2017, 279.999 km): 7.399 EUR, cu 31% sub mediana de 10.650 EUR (8 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-dsg-highline-ID7HQnWo.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.6 TDI DSG Highline (2017, 279.999 km): 7.399 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-dsg-highline-ID7HQnWo.html) |
-| 2026-12-03 15:08 | 🎯 Sub țintă | VW Golf | Volkswagen Golf (2006, 254.290 km): 3.499 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ID7HQXpt.html) |
-| 2026-12-03 15:08 | 💎 Ofertă bună | VW Golf | Volkswagen Golf 1.5 TSI ACT OPF BlueMotion Comfortline (2020, 196.560 km): 10.999 EUR, cu 21% sub mediana de 13.870 EUR (18 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-5-tsi-act-opf-bluemotion-comfortline-ID7HQO1q.html) |
