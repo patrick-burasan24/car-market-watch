@@ -1,6 +1,6 @@
 # 🚗 Car Market Watch: raport de prețuri
 
-_Generat automat: 2026-12-05 20:40 UTC. Botul rulează la ~6 ore până pe 2026-12-11._
+_Generat automat: 2026-12-06 07:46 UTC. Botul rulează la ~6 ore până pe 2026-12-11._
 
 > Rândurile marcate cu 🧪 sunt **date simulate** (20 nov–1 dec), generate ca demo. Restul sunt observații reale de pe Autovit.ro.
 
@@ -8,6 +8,7 @@ _Generat automat: 2026-12-05 20:40 UTC. Botul rulează la ~6 ore până pe 2026-
 
 | Pornită (UTC) | Stare | Pagini | Anunțuri | Notă |
 |---|---|---:|---:|---|
+| 2026-12-06 07:46 | ✅ ok | 6 | 192 |  |
 | 2026-12-05 20:40 | ✅ ok | 6 | 192 |  |
 | 2026-12-05 07:59 | ✅ ok | 6 | 192 |  |
 | 2026-12-04 20:58 | ✅ ok | 6 | 192 |  |
@@ -15,20 +16,21 @@ _Generat automat: 2026-12-05 20:40 UTC. Botul rulează la ~6 ore până pe 2026-
 | 2026-12-03 15:08 | ✅ ok | 6 | 192 |  |
 | 2026-12-02 10:59 | ✅ ok | 6 | 192 |  |
 | 2026-12-01 10:22 | ✅ ok | 6 | 192 |  |
-| 🧪 2026-12-01 06:17 | ✅ ok | 6 | 68 | date simulate |
 
 ## Piața pe scurt (ultima observație a fiecărui anunț, EUR)
 
 | Căutare | Anunțuri urmărite | Min | Mediană | Max |
 |---|---:|---:|---:|---:|
 | Dacia Logan | 138 | 2.299 | 8.495 | 19.741 |
-| Skoda Octavia | 203 | 2.499 | 15.450 | 42.223 |
-| VW Golf | 161 | 1.800 | 13.950 | 37.900 |
+| Skoda Octavia | 206 | 2.499 | 15.420 | 42.223 |
+| VW Golf | 163 | 1.800 | 13.950 | 37.900 |
 
-## Alerte (ultimele 60 din 294)
+## Alerte (ultimele 60 din 296)
 
 | Când (UTC) | Tip | Căutare | Detalii | Link |
 |---|---|---|---|---|
+| 2026-12-06 07:46 | 💎 Ofertă bună | VW Golf | Volkswagen Golf 1.6 TDI BMT Comfortline (2016, 289.000 km): 6.900 EUR, cu 33% sub mediana de 10.245 EUR (14 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-bmt-comfortline-ID7HMitB.html) |
+| 2026-12-06 07:46 | 🎯 Sub țintă | VW Golf | Volkswagen Golf 1.6 TDI BMT Comfortline (2016, 289.000 km): 6.900 EUR ≤ ținta ta de 8.000 EUR | [anunț](https://www.autovit.ro/autoturisme/anunt/volkswagen-golf-ver-1-6-tdi-bmt-comfortline-ID7HMitB.html) |
 | 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI Ambition (2022, 167.760 km): 13.390 EUR, cu 16% sub mediana de 15.983 EUR (108 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-ID7HQmJA.html) |
 | 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 1.6 TDI Active (2020, 179.000 km): 10.990 EUR, cu 23% sub mediana de 14.249 EUR (35 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-1-6-tdi-active-ID7HGWc0.html) |
 | 2026-12-05 20:40 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia (2021, 190.190 km): 10.498 EUR, cu 34% sub mediana de 15.790 EUR (85 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ID7HQS5a.html) |
@@ -87,5 +89,3 @@ _Generat automat: 2026-12-05 20:40 UTC. Botul rulează la ~6 ore până pe 2026-
 | 2026-12-03 15:08 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia (2022, 160.000 km): 12.950 EUR, cu 19% sub mediana de 16.000 EUR (71 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ID7HQPXr.html) |
 | 2026-12-03 15:08 | 📉 Scădere preț | Skoda Octavia | Skoda Octavia 2.0 TDI Ambition (2022, 96.648 km): 15.790 -\> 15.490 EUR (-1.9%) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-ID7HQEe1.html) |
 | 2026-12-03 15:08 | 📉 Scădere preț | Skoda Octavia | Skoda Octavia 2.0 TDI Ambition (2023, 149.092 km): 13.790 -\> 13.490 EUR (-2.2%) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-ID7HQEN5.html) |
-| 2026-12-03 15:08 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI (Green tec) DSG Ambition (2023, 227.645 km): 13.794 EUR, cu 19% sub mediana de 16.945 EUR (64 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-green-tec-dsg-ambition-ID7HQYu8.html) |
-| 2026-12-03 15:08 | 💎 Ofertă bună | Skoda Octavia | Skoda Octavia 2.0 TDI AMBITION DSG (2021, 222.143 km): 12.400 EUR, cu 22% sub mediana de 15.900 EUR (49 anunțuri comparabile) | [anunț](https://www.autovit.ro/autoturisme/anunt/skoda-octavia-ver-2-0-tdi-ambition-dsg-ID7HR84S.html) |
