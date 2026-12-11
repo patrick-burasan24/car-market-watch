@@ -2,7 +2,7 @@
 
 Comenzi:
   run          o rulare reală (asta pornește GitHub Actions la ~6 ore)
-  seed-fake    generează istoricul fictiv 20 nov – 1 dec
+  seed-fake    generează istoricul fictiv 20 nov - 1 dec
   report       regenerează doar reports/ALERTS.md
 
 Coduri de ieșire (Actions le folosește ca să coloreze job-ul):

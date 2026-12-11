@@ -1,4 +1,4 @@
-"""Generator de istoric FICTIV (20 nov – 1 dec), pentru demo.
+"""Generator de istoric FICTIV (20 nov - 1 dec), pentru demo.
 
 Ce face: simulează rulări la fiecare 6 ore, exact ca botul real, cu anunțuri
 inventate care își schimbă prețul, apar sau dispar (sunt „vândute”).

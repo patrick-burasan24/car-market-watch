@@ -1,6 +1,6 @@
 """Fetcher-ul politicos: singurul loc din proiect care vorbește HTTP.
 
-Aici stau regulile 2–6 din curs:
+Aici stau regulile 2-6 din curs:
   2. citim robots.txt și refuzăm URL-urile interzise;
   3. ne identificăm în User-Agent;
   4. lăsăm ≥ 1 s între cereri și facem backoff la 429/503;
