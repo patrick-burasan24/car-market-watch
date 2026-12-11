@@ -1,4 +1,3 @@
-# Car Market Watch: contribuțiile echipei
  
 Proiect: pipeline de scraping pentru anunțuri auto (Autovit.ro), cu stocare în SQLite și alerte de preț.
  
@@ -39,3 +38,4 @@ A proiectat și implementat stocarea în SQLite (`storage.py`), un singur fișie
 - **Separarea datelor reale de cele simulate**: coloana `is_simulated` și filtrarea ei la calculul comparabilelor.
 - **Potrivit pentru cloud**: SQLite nu are nevoie de server, iar baza se descarcă și se urcă înapoi la fiecare rulare pe GitHub Actions.
  
+
